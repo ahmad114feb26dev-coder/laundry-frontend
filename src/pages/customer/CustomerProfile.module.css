@@ -1,0 +1,122 @@
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space6);
+  min-width: 0;
+}
+
+.title {
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.subtitle {
+  margin-top: var(--space1);
+  font-size: 0.9375rem;
+  color: var(--textsubtle);
+}
+
+.card {
+  padding: var(--space5);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space3);
+  margin-bottom: var(--space5);
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: var(--radius2);
+  background-color: var(--brandsoft);
+  color: var(--brand);
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.smallicon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--brand);
+  flex-shrink: 0;
+}
+
+.heading {
+  min-width: 0;
+  flex: 1;
+}
+
+.cardtitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.cardsub {
+  margin-top: var(--space1);
+  font-size: 0.875rem;
+  color: var(--textsubtle);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space5);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space4);
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space4);
+  padding: var(--space4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius3);
+  background-color: var(--bg);
+}
+
+.addresshead {
+  display: flex;
+  align-items: center;
+  gap: var(--space2);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: var(--space6);
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .actions {
+    flex-direction: row;
+  }
+}

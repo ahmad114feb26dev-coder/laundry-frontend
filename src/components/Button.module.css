@@ -1,0 +1,125 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space2);
+  min-height: var(--touch);
+  min-width: var(--touch);
+  padding: var(--space2) var(--space4);
+  border: 1px solid transparent;
+  border-radius: var(--radius2);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.primary {
+  background-color: var(--brand);
+  color: var(--inverse);
+  box-shadow: var(--shadow1);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--brandhover);
+}
+
+.primary:active:not(:disabled) {
+  background-color: var(--brandactive);
+}
+
+.secondary {
+  background-color: var(--dark);
+  color: var(--inverse);
+  box-shadow: var(--shadow1);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--darkalt);
+}
+
+.outline {
+  background-color: var(--surface);
+  border-color: var(--borderstrong);
+  color: var(--text);
+}
+
+.outline:hover:not(:disabled) {
+  background-color: var(--muted);
+}
+
+.danger {
+  background-color: var(--danger);
+  color: var(--inverse);
+  box-shadow: var(--shadow1);
+}
+
+.danger:hover:not(:disabled) {
+  background-color: var(--dangerhover);
+}
+
+.dangeroutline {
+  background-color: var(--rosesoft);
+  border-color: var(--roseborder);
+  color: var(--rosetext);
+}
+
+.dangeroutline:hover:not(:disabled) {
+  background-color: #ffe4e6;
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--textmuted);
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--muted);
+  color: var(--text);
+}
+
+.small {
+  min-height: var(--touch);
+  padding: var(--space2) var(--space3);
+  font-size: 0.875rem;
+}
+
+.medium {
+  min-height: var(--touch);
+  padding: var(--space2) var(--space4);
+  font-size: 0.9375rem;
+}
+
+.large {
+  min-height: 48px;
+  padding: var(--space3) var(--space5);
+  font-size: 1rem;
+}
+
+.full {
+  width: 100%;
+}
+
+.spinner {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  animation: spin 0.9s linear infinite;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space2);
+  min-width: 0;
+}

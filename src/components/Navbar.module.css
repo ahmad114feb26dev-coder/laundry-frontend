@@ -1,0 +1,414 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space2);
+  min-height: var(--header);
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--space3);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--space2);
+  min-width: 0;
+}
+
+.menu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--touch);
+  height: var(--touch);
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  background-color: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.menu:hover {
+  background-color: var(--muted);
+}
+
+.header .menu {
+  display: none;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space2);
+  min-width: 0;
+}
+
+.mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: var(--radius2);
+  background-color: var(--brand);
+  color: var(--inverse);
+}
+
+.brandtext {
+  min-width: 0;
+}
+
+.brandname {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brandsub {
+  display: none;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--textsubtle);
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: var(--space1);
+  min-width: 0;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space1);
+  min-height: var(--touch);
+  padding: 0 var(--space2);
+  border-radius: var(--radius2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--textmuted);
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.link:hover {
+  background-color: var(--muted);
+  color: var(--text);
+}
+
+.active {
+  background-color: var(--brandsoft);
+  color: var(--brandtext);
+}
+
+.icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+}
+
+.mobilebadge {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.account {
+  position: relative;
+  display: none;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.profilebtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space1);
+  min-width: var(--touch);
+  min-height: var(--touch);
+  padding: var(--space1) var(--space2);
+  border: 1px solid var(--border);
+  border-radius: var(--radiusfull);
+  background-color: var(--surface);
+  color: var(--textmuted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.profilebtn:hover {
+  background-color: var(--muted);
+  color: var(--text);
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radiusfull);
+  background-color: var(--brandsoft);
+  color: var(--brandtext);
+  flex-shrink: 0;
+}
+
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.chevronopen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + var(--space2));
+  right: 0;
+  z-index: 50;
+  width: min(calc(100vw - 1.5rem), 18rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius3);
+  background-color: var(--surface);
+  box-shadow: var(--shadow3);
+  padding: var(--space4);
+}
+
+.drophead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space2);
+  padding-bottom: var(--space3);
+  border-bottom: 1px solid var(--border);
+}
+
+.dropuser {
+  display: flex;
+  align-items: center;
+  gap: var(--space3);
+  min-width: 0;
+  flex: 1;
+}
+
+.dropavatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius2);
+  background-color: var(--brandsoft);
+  color: var(--brandtext);
+  flex-shrink: 0;
+}
+
+.dropmeta {
+  min-width: 0;
+  flex: 1;
+}
+
+.dropname {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.dropphone {
+  font-size: 0.8125rem;
+  color: var(--textsubtle);
+}
+
+.dropbody {
+  margin-top: var(--space3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space2);
+}
+
+.droplink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space2);
+  min-height: var(--touch);
+  padding: 0 var(--space3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius2);
+  background-color: var(--bg);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: background-color 0.15s ease;
+}
+
+.droplink:hover {
+  background-color: var(--muted);
+}
+
+.droplinkleft {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space2);
+}
+
+.smallicon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(15, 23, 42, 0.45);
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 55;
+  width: min(84vw, 310px);
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  box-shadow: var(--shadow3);
+}
+
+.drawerhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space2);
+  min-height: var(--header);
+  padding: 0 var(--space4);
+  border-bottom: 1px solid var(--border);
+}
+
+.draweruser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space2);
+  padding: var(--space4);
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.drawerinfo {
+  min-width: 0;
+  flex: 1;
+}
+
+.drawername {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.drawerphone {
+  font-size: 0.8125rem;
+  color: var(--textsubtle);
+}
+
+.drawerlinks {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space1);
+  padding: var(--space3);
+}
+
+.drawerlink {
+  display: flex;
+  align-items: center;
+  gap: var(--space3);
+  min-height: var(--touch);
+  padding: 0 var(--space3);
+  border-radius: var(--radius2);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.drawerlink:hover {
+  background-color: var(--muted);
+}
+
+.drawerfoot {
+  padding: var(--space4);
+  border-top: 1px solid var(--border);
+}
+
+.admin {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding: 0 var(--space6);
+  }
+
+  .brandname {
+    font-size: 1rem;
+  }
+
+  .brandsub {
+    display: block;
+  }
+
+  .mobilebadge {
+    display: none;
+  }
+
+  .account {
+    display: flex;
+  }
+
+  .header .menu {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 1025px) {
+  .admin {
+    display: none;
+  }
+
+  .horizontal .menu {
+    display: none;
+  }
+
+  .horizontal .nav {
+    display: flex;
+  }
+
+  .link {
+    padding: 0 var(--space3);
+    gap: var(--space2);
+  }
+}

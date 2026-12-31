@@ -1,0 +1,97 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space3);
+  height: 100%;
+  padding: var(--space4);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space3);
+  min-width: 0;
+}
+
+.info {
+  min-width: 0;
+  flex: 1;
+}
+
+.label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--textsubtle);
+}
+
+.value {
+  margin-top: var(--space1);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.hint {
+  margin-top: var(--space1);
+  font-size: 0.75rem;
+  color: var(--textsubtle);
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: var(--radius2);
+}
+
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.teal {
+  background-color: var(--brandsoft);
+  color: var(--brand);
+}
+
+.amber {
+  background-color: var(--ambersoft);
+  color: var(--ambertext);
+}
+
+.indigo {
+  background-color: var(--indigosoft);
+  color: var(--indigotext);
+}
+
+.emerald {
+  background-color: var(--emeraldsoft);
+  color: var(--emeraldtext);
+}
+
+.rose {
+  background-color: var(--rosesoft);
+  color: var(--rosetext);
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space1);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brandtext);
+  padding-top: var(--space2);
+  border-top: 1px solid var(--border);
+}
+
+.action:hover {
+  color: var(--brandactive);
+}
