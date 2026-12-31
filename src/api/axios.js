@@ -55,7 +55,13 @@ export function registerUnauthorizedHandler(handler) {
   unauthorizedHandler = handler;
 }
 
-const API_BASE_URL = (import.meta.env.VITE_API_URL || '/api').replace(/\/+$/, '');
+const rawApiUrl = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+export const API_BASE_URL = rawApiUrl
+  ? rawApiUrl.endsWith('/api')
+    ? rawApiUrl
+    : `${rawApiUrl}/api`
+  : '/api';
+export const API_ORIGIN = rawApiUrl ? rawApiUrl.replace(/\/api$/, '') : '';
 
 export const api = axios.create({
   baseURL: API_BASE_URL,

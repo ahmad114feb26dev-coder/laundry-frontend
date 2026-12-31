@@ -1,3 +1,5 @@
+import { API_ORIGIN } from '../api/axios';
+
 export const SERVICE_TYPE_OPTIONS = Object.freeze([
   { value: 'washing', label: 'Washing' },
   { value: 'ironing', label: 'Ironing' },
@@ -114,6 +116,11 @@ export function getDefaultServiceImage(service) {
 
 export function getServiceImage(service) {
   const custom = String(service?.imageUrl || '').trim();
-  if (custom) return custom;
+  if (custom) {
+    if (custom.startsWith('/api/uploads/') && API_ORIGIN) {
+      return `${API_ORIGIN}${custom}`;
+    }
+    return custom;
+  }
   return getDefaultServiceImage(service);
 }
